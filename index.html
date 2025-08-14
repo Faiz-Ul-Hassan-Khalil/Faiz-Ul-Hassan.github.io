@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Autos</title>
+    <!-- Favicon for all browsers and devices -->
+   <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+   <link rel="icon" type="image/png" sizes="16x16" href="images/favicon.png">
+   <link rel="apple-touch-icon" sizes="180x180" href="images/favicon.png">
+   <link rel="manifest" href="site.webmanifest">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <div class="developer-credit">Developed by Faiz Ul Hassan @2025</div>
+</head>
+<body>
+
+<div class="car-container" id="carContainer">
+   <div class="header">
+    <div class="logo">LUXURY AUTOS</div>
+    <div class="search-container">
+        <input type="text" id="searchInput" placeholder="Search cars...">
+        <button id="searchBtn">🔍</button>
+    </div>
+</div>
+
+    <div class="info-panel">
+        <div class="car-title" id="carTitle"></div>
+        <div class="separator"></div>
+        <button class="specs-toggle" id="specsToggle">Show Specs</button>
+    </div>
+    
+    <div class="car-specs" id="carSpecs"></div>
+    <div class="more-photos" id="morePhotos"></div>
+    <div class="progress-indicator" id="progressIndicator"></div>
+
+    <div class="engine-controls">
+        <button class="engine-sound-btn" id="soundBtn">▶ Engine Sound</button>
+    </div>
+
+    <button class="nav-button prev-btn">←</button>
+    <button class="nav-button next-btn">→</button>
+</div>
+
+<audio id="engineAudio"></audio>
+
+<div class="lightbox" id="lightbox">
+    <span class="lightbox-close">×</span>
+    <div class="lightbox-content">
+        <img id="lightboxImage" src="" alt="Car Photo">
+        <div class="lightbox-nav">
+            <button>←</button>
+            <button>→</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
